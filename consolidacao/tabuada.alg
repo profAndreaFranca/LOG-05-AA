@@ -1,0 +1,22 @@
+algoritmo "Maquina de Tabuada"
+
+var
+   numero: inteiro
+   contador: inteiro
+   resultado: inteiro
+
+inicio
+
+   escreva("Digite um numero: ")
+   leia(numero)
+
+   para contador de 1 ate 10 faca
+
+      resultado <- numero * contador
+
+      escreval(numero, " x ",
+               contador, " = ", resultado)
+
+   fimpara
+
+fimalgoritmo
